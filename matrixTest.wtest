@@ -1,9 +1,10 @@
+import pasajeros.*
 
 
-describe "group of tests " {
+describe "group of Matrix el elegido " {
 
-  test "test 01" {
-    assert.equals(100, 50+50)
+  test "Morfeo no es el elegido" {
+    assert.notThat(morfeo.esElElegido()) //BOOLEANOS FALSO
   }
 
 }
